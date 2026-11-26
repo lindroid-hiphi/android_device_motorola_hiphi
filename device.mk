@@ -86,6 +86,13 @@ PRODUCT_PACKAGES += \
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 
+# ThermalTile quicktile thermal profile switcher
+PRODUCT_PACKAGES += \
+    ThermalTile
+PRODUCT_VENDOR_PROPERTIES += \
+    persist.sys.thermal.profile=cool
+
+    
 # VINTF
 ODM_MANIFEST_SKUS +=  dn dnp n np
 ODM_MANIFEST_DN_FILES := \
